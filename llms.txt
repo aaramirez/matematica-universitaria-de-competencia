@@ -1,0 +1,11 @@
+# Matemática universitaria de competencia
+
+> Preparación para el Putnam, la IMC y las competencias iberoamericanas interuniversitarias: las familias de problemas de cálculo, análisis, álgebra lineal, álgebra, teoría de números, probabilidad y combinatoria, con técnicas, problemas resueltos, simulacros con reloj y el trabajo del equipo de la universidad.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/matematica-universitaria-de-competencia/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/matematica-universitaria-de-competencia/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/matematica-universitaria-de-competencia/temario.md)
